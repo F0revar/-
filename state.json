@@ -7048,10 +7048,10 @@
     }
   ],
   "cursor": "2125853628250599730",
-  "lastAttemptAt": "2026-12-01T02:24:06.050Z",
+  "lastAttemptAt": "2026-12-01T21:21:17.063Z",
   "lastSuccessAt": "2026-12-01T02:24:06.050Z",
-  "status": "ok",
-  "error": null,
+  "status": "error",
+  "error": "免费来源返回 HTTP 404",
   "collection": {
     "pages": 1,
     "requests": 2,
