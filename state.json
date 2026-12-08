@@ -7606,10 +7606,10 @@
     }
   ],
   "cursor": "2129481549313970616",
-  "lastAttemptAt": "2026-12-08T03:35:12.205Z",
+  "lastAttemptAt": "2026-12-08T15:35:49.073Z",
   "lastSuccessAt": "2026-12-08T03:35:12.205Z",
-  "status": "ok",
-  "error": null,
+  "status": "error",
+  "error": "免费来源返回 HTTP 404",
   "collection": {
     "pages": 2,
     "requests": 3,
