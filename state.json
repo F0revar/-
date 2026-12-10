@@ -7657,10 +7657,10 @@
     }
   ],
   "cursor": "2130890565025968208",
-  "lastAttemptAt": "2026-12-10T05:44:45.277Z",
+  "lastAttemptAt": "2026-12-10T22:57:40.175Z",
   "lastSuccessAt": "2026-12-10T05:44:45.277Z",
-  "status": "ok",
-  "error": null,
+  "status": "error",
+  "error": "免费来源返回 HTTP 404",
   "collection": {
     "pages": 2,
     "requests": 3,
