@@ -2,6 +2,440 @@
   "schemaVersion": 1,
   "posts": [
     {
+      "id": "2131605063332397160",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@agresorbtw yw",
+      "createdAt": "2026-12-12T04:20:25.000Z",
+      "url": "https://x.com/thsottiaux/status/2131605063332397160",
+      "kind": "reply",
+      "replyToId": "2131603573549003202",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "f318a178eae7db38fd2ec638a0dc3885dceac7a7a4f8854d2438a292b66888ed",
+      "firstSeenAt": "2026-12-12T05:55:47.031Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
+      "editedAt": null
+    },
+    {
+      "id": "2131604665330745766",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@DanDr1s Indeed it is SoTA, but do you notice anything else? https://t.co/rICubS7HVs",
+      "createdAt": "2026-12-12T04:18:50.000Z",
+      "url": "https://x.com/thsottiaux/status/2131604665330745766",
+      "kind": "reply",
+      "replyToId": "2131471559281820081",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "b7b434b128c2d9ceee85a16d3234617cf20fd6663bb30beb050c2bab2afbc83f",
+      "firstSeenAt": "2026-12-12T05:55:47.031Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
+      "editedAt": null
+    },
+    {
+      "id": "2131602423676641488",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "Happy GPT-6.3 Astra day. Reset landed. https://t.co/OX5wriCWkq",
+      "createdAt": "2026-12-12T04:09:55.000Z",
+      "url": "https://x.com/thsottiaux/status/2131602423676641488",
+      "kind": "quote",
+      "replyToId": null,
+      "quote": {
+        "id": "2131494304573215049",
+        "authorId": "1953337039510003712",
+        "handle": "thsottiaux",
+        "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
+        "createdAt": "2026-12-11T21:00:18.000Z",
+        "url": "https://x.com/thsottiaux/status/2131494304573215049",
+        "kind": "post",
+        "replyToId": null,
+        "quote": null,
+        "verified": true,
+        "source": "fxembed"
+      },
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "448885b4b98a646cd0b5657f1dab1335cbeccab34be94080b30135b253d2d5d5",
+      "firstSeenAt": "2026-12-12T05:55:47.031Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
+      "editedAt": null
+    },
+    {
+      "id": "2131577990144569588",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@keegabit !!",
+      "createdAt": "2026-12-12T02:32:50.000Z",
+      "url": "https://x.com/thsottiaux/status/2131577990144569588",
+      "kind": "reply",
+      "replyToId": "2131476754468397559",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "6c9342618e59430d1878d23419a2491031b2accd3229643b2acdfeb2f38a55ae",
+      "firstSeenAt": "2026-12-12T05:55:47.031Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
+      "editedAt": null
+    },
+    {
+      "id": "2131575519003165157",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@BenjaminDEKR Any tool you give it. You can ask it to write everything in assembly, write its own engine in C++, use threejs or do everything using Blender or other animation tools. I was most impressed when asking it to work purely in C++ and write everything from scratch personally.",
+      "createdAt": "2026-12-12T02:23:01.000Z",
+      "url": "https://x.com/thsottiaux/status/2131575519003165157",
+      "kind": "reply",
+      "replyToId": "2131494372478951808",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "655327f00cb686a72e0f056a54e5f0e6b155d6891e2443799fc0e1cd1203fd9c",
+      "firstSeenAt": "2026-12-12T05:55:47.031Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
+      "editedAt": null
+    },
+    {
+      "id": "2131549443787001867",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@Elshayib Efficient, smart, usable. Pick three.",
+      "createdAt": "2026-12-12T00:39:24.000Z",
+      "url": "https://x.com/thsottiaux/status/2131549443787001867",
+      "kind": "reply",
+      "replyToId": "2131492409678983341",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "858606f7acb0a9bffb322ab450e2419b6cab0760315ef9aa9e595a6674437ad6",
+      "firstSeenAt": "2026-12-12T05:55:47.031Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
+      "editedAt": null
+    },
+    {
+      "id": "2131549316649214340",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@martyamark Only one way to find out",
+      "createdAt": "2026-12-12T00:38:54.000Z",
+      "url": "https://x.com/thsottiaux/status/2131549316649214340",
+      "kind": "reply",
+      "replyToId": "2131488519465914827",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "fc117c4d0c42123a9c4e421545360d89152df2386333026b45db50afd1ea6670",
+      "firstSeenAt": "2026-12-12T05:55:47.031Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
+      "editedAt": null
+    },
+    {
+      "id": "2131545206873030812",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@clavicular Not the tweet we expected, but the tweet we deserved",
+      "createdAt": "2026-12-12T00:22:34.000Z",
+      "url": "https://x.com/thsottiaux/status/2131545206873030812",
+      "kind": "reply",
+      "replyToId": "2131498515415355899",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "59be612e4b3b428c8d46c17b2d733d3e8e5126f70741b25f87868a594ffb153d",
+      "firstSeenAt": "2026-12-12T05:55:47.031Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
+      "editedAt": null
+    },
+    {
+      "id": "2131498097675243777",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@shownotover Silly goose. Try it first. We also have 3X usage in the plans!",
+      "createdAt": "2026-12-11T21:15:22.000Z",
+      "url": "https://x.com/thsottiaux/status/2131498097675243777",
+      "kind": "reply",
+      "replyToId": "2131477888826548228",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "01f2637c295236fe1dcdd3887643200b078f25e573c400cd3134c441532d6614",
+      "firstSeenAt": "2026-12-12T05:55:47.031Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
+      "editedAt": null
+    },
+    {
+      "id": "2131497679494726013",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@vu0tran Deja Vu",
+      "createdAt": "2026-12-11T21:13:42.000Z",
+      "url": "https://x.com/thsottiaux/status/2131497679494726013",
+      "kind": "reply",
+      "replyToId": "2131471943656513616",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "7f58c4f4230cc508bf05fea76726cef6c1ca6e5d8c97b49b704af37c7a7dab0d",
+      "firstSeenAt": "2026-12-12T05:55:47.031Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
+      "editedAt": null
+    },
+    {
+      "id": "2131497046062571568",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@Tuteth_ Model did pretty much everything for this release",
+      "createdAt": "2026-12-11T21:11:11.000Z",
+      "url": "https://x.com/thsottiaux/status/2131497046062571568",
+      "kind": "reply",
+      "replyToId": "2131494824876576958",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "73c833c9a66edaffdfe3fcb14604fbe4d7e5e1f4e34152927571e7b84bdd1e23",
+      "firstSeenAt": "2026-12-12T05:55:47.031Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
+      "editedAt": null
+    },
+    {
+      "id": "2131494304573215049",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "Fun fact, 3X usage for GPT-6.3 Astra means that the resets hit 3X harder 👀 \n\nAnother fun fact, today is OpenAI's 11th birthday. It's December 11. Tweet went out at 11:11.\n\nTwo reasons to celebrate. Reset lands by 8pm PST. Enjoy. https://t.co/tEHTZRENg4",
+      "createdAt": "2026-12-11T21:00:18.000Z",
+      "url": "https://x.com/thsottiaux/status/2131494304573215049",
+      "kind": "post",
+      "replyToId": null,
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "df3bbd52532c6fb1cae84026aa9e6c6048d19d961a881a2e38ef073ba52a4719",
+      "firstSeenAt": "2026-12-12T05:55:47.031Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
+      "editedAt": null
+    },
+    {
+      "id": "2131492392696250471",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@AcerFur The emperor has spoken",
+      "createdAt": "2026-12-11T20:52:42.000Z",
+      "url": "https://x.com/thsottiaux/status/2131492392696250471",
+      "kind": "reply",
+      "replyToId": "2131486847188500715",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "9b74c2be553b28a88d0d705db0cb78326095c92c4e027d3cefe9048f552e2744",
+      "firstSeenAt": "2026-12-12T05:55:47.031Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
+      "editedAt": null
+    },
+    {
+      "id": "2131491903376175315",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "When we gave Ben access, I couldn't quite believe what he was able to do with the model in just 24 hours. This was one of the most fun launches to work on in a while.\n\nEveryone internally also got quite distracted making games.",
+      "createdAt": "2026-12-11T20:50:45.000Z",
+      "url": "https://x.com/thsottiaux/status/2131491903376175315",
+      "kind": "quote",
+      "replyToId": null,
+      "quote": {
+        "id": "2131482130106773628",
+        "authorId": "1547950228396838912",
+        "handle": "davis7",
+        "text": "Thread of some of the many things I've been doing with GPT-6.3 Astra\n\nYou can do pretty much anything with this model, I have been having way too much fun with it\n\nFirst, this is a very early concept for something much bigger I'm working on\n\n1/7 https://t.co/9pLrqJFw8F",
+        "createdAt": "2026-12-11T20:11:55.000Z",
+        "url": "https://x.com/davis7/status/2131482130106773628",
+        "kind": "post",
+        "replyToId": null,
+        "quote": null,
+        "verified": true,
+        "source": "fxembed"
+      },
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "7937fe4b959111dabadc45cc5a081bf9a92fef4dc555f38f9568b6e8b21314a2",
+      "firstSeenAt": "2026-12-12T05:55:47.031Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
+      "editedAt": null
+    },
+    {
+      "id": "2131491465356619941",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@trq212 Le GPT 6.3",
+      "createdAt": "2026-12-11T20:49:01.000Z",
+      "url": "https://x.com/thsottiaux/status/2131491465356619941",
+      "kind": "reply",
+      "replyToId": "2131482656366121032",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "1a1faa33567fdd5c5e00a6a91e1b125e61e094125686d15c0ec57e44b17f10e1",
+      "firstSeenAt": "2026-12-12T05:55:47.031Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
+      "editedAt": null
+    },
+    {
+      "id": "2131476812819837302",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@richiemcilroy Let's go",
+      "createdAt": "2026-12-11T19:50:47.000Z",
+      "url": "https://x.com/thsottiaux/status/2131476812819837302",
+      "kind": "reply",
+      "replyToId": "2131470119125786692",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "b38d139e8e0a95aae749680591faf20c3a28113fbf33028e508816a9840a3730",
+      "firstSeenAt": "2026-12-12T05:55:47.031Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
+      "editedAt": null
+    },
+    {
+      "id": "2131474038921089027",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@theo Sorry for GPT-6.2 Astra and thank you for all the feedback. Also sorry for your brain.",
+      "createdAt": "2026-12-11T19:39:46.000Z",
+      "url": "https://x.com/thsottiaux/status/2131474038921089027",
+      "kind": "reply",
+      "replyToId": "2131469258349818179",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "cdd0af15a004c7eec142c542f965a22d3b31222b5b19f2d9c629de1cb0eb0dc0",
+      "firstSeenAt": "2026-12-12T05:55:47.031Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
+      "editedAt": null
+    },
+    {
+      "id": "2131473806346813510",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "We are launching GPT-6.3 Astra with 3X the usage on paid plans compared to prior Astra models.\n\nUpdate the desktop app or CLI to get access. Also comes with new persistent mode, where GPT-6.3 Astra will go further, explore more and potentially work for days on your hardest tasks.",
+      "createdAt": "2026-12-11T19:38:50.000Z",
+      "url": "https://x.com/thsottiaux/status/2131473806346813510",
+      "kind": "quote",
+      "replyToId": null,
+      "quote": {
+        "id": "2131467777986945381",
+        "authorId": "1633874951508721686",
+        "handle": "OpenAIDevs",
+        "text": "GPT-6.3 Astra is our new flagship model for coding, professional work, and design.\n\nIt’s better at understanding what you want, following your instructions, and explaining its work. It also natively understands audio and video.\n\nGPT-6.3 Astra is our fastest frontier model to date, and is available in Codex and the API today.",
+        "createdAt": "2026-12-11T19:14:53.000Z",
+        "url": "https://x.com/OpenAIDevs/status/2131467777986945381",
+        "kind": "post",
+        "replyToId": null,
+        "quote": null,
+        "verified": true,
+        "source": "fxembed"
+      },
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "90a5a4c78515856b321f8729826d21c3e9a79c29b959a2068df1db776c37e283",
+      "firstSeenAt": "2026-12-12T05:55:47.031Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
+      "editedAt": null
+    },
+    {
+      "id": "2131467464085262744",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "GPT-6.3 Astra\n\nThis one is a banger. First model where it all clicks, smart, efficient, usable. Comes with native video and audio understanding. Is best in class, but somehow also incredibly affordable on task / cost basis. I cannot wait for you all to try it.\n\nAnd with 3X usage in the paid plans compared to previous Astra models so that you can use this all day.\n\nhttps://t.co/Zk7BcaFXMw",
+      "createdAt": "2026-12-11T19:13:38.000Z",
+      "url": "https://x.com/thsottiaux/status/2131467464085262744",
+      "kind": "post",
+      "replyToId": null,
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "137df29c8d0c8f682a14ac8ea43f0b1a5ff4449df1744e5db3e9b211dbc0296d",
+      "firstSeenAt": "2026-12-12T05:55:47.031Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
+      "editedAt": null
+    },
+    {
+      "id": "2131466277340475622",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@AdamHoltererer $",
+      "createdAt": "2026-12-11T19:08:55.000Z",
+      "url": "https://x.com/thsottiaux/status/2131466277340475622",
+      "kind": "reply",
+      "replyToId": "2131464960375165213",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "2576c6effde89e699dde05b206a96cba3d3c16000e8d9e6b5cc4b64b31953223",
+      "firstSeenAt": "2026-12-12T05:55:47.031Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
+      "editedAt": null
+    },
+    {
+      "id": "2131157105940038072",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "What else should we improvel?",
+      "createdAt": "2026-12-10T22:40:23.000Z",
+      "url": "https://x.com/thsottiaux/status/2131157105940038072",
+      "kind": "quote",
+      "replyToId": null,
+      "quote": {
+        "id": "2131080065643667891",
+        "authorId": "1156955921861545984",
+        "handle": "edbayes",
+        "text": "🧼 lots of simplifications in today's release across chatgpt/codex web and desktop including:\n- simplified visual design and IA\n- recents now includes artifacts like pages and slides\n- fully customizable left sidebar\n- lots of convo cleanup - should feel snappier and smoother\n- more memory and perf improvements\n\nlet us know if you have any feedback!",
+        "createdAt": "2026-12-10T17:34:15.000Z",
+        "url": "https://x.com/edbayes/status/2131080065643667891",
+        "kind": "post",
+        "replyToId": null,
+        "quote": null,
+        "verified": true,
+        "source": "fxembed"
+      },
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "f05081e869b15c1220f0983db230fe5510b02b50402a24c388de9be5c8de2282",
+      "firstSeenAt": "2026-12-12T05:55:47.031Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
+      "editedAt": null
+    },
+    {
+      "id": "2131156698006159392",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "Entering an era of leaps and breakthroughs",
+      "createdAt": "2026-12-10T22:38:46.000Z",
+      "url": "https://x.com/thsottiaux/status/2131156698006159392",
+      "kind": "quote",
+      "replyToId": null,
+      "quote": {
+        "id": "2131129311134650805",
+        "authorId": "4398626122",
+        "handle": "OpenAI",
+        "text": "GPT-6.2 Astra wrote its own software to analyze raw cryo-electron microscopy images into a 3D map of a protein in hours—an analysis that usually takes weeks.\n\nIts maps capture fine molecular details that can help scientists understand how drugs bind to proteins and guide the design of more potent compounds. Accelerating this process could help bring new medicines to patients faster.\n\nWe built CryoAnalysisBench with @ligobiosciences to measure how well AI can help scientists turn microscope data into detailed molecular structures. It covers 100 tasks, from reconstructing 3D maps to building models that show where individual atoms sit.\n\nOver time, faster molecular structure reconstruction could give researchers insights into these dynamic interactions and help our understanding of cellular biological processes to deliver promising drug candidates.\n\nhttps://t.co/A791bPPy8m",
+        "createdAt": "2026-12-10T20:49:56.000Z",
+        "url": "https://x.com/OpenAI/status/2131129311134650805",
+        "kind": "post",
+        "replyToId": null,
+        "quote": null,
+        "verified": true,
+        "source": "fxembed"
+      },
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "a3c6bfc1af6617788a66213ea108ab994f1090d6c11314e2b98977ac7a4aa07f",
+      "firstSeenAt": "2026-12-12T05:55:47.031Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
+      "editedAt": null
+    },
+    {
       "id": "2130890565025968208",
       "authorId": "1953337039510003712",
       "handle": "thsottiaux",
@@ -15,7 +449,7 @@
       "source": "fxembed",
       "fingerprint": "8446e76d3a1b2bdf3401534b2ff330bec6bde240a324a9a51c1ffbcb3ec6bac1",
       "firstSeenAt": "2026-12-10T05:44:45.277Z",
-      "lastSeenAt": "2026-12-10T05:44:45.277Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -32,7 +466,7 @@
       "source": "fxembed",
       "fingerprint": "ce17b16f1c8bd6c6953dfb1cd32a494dd81dce3e3569876dcbfe2eaf3c267cd2",
       "firstSeenAt": "2026-12-09T01:53:46.948Z",
-      "lastSeenAt": "2026-12-10T05:44:45.277Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -49,7 +483,7 @@
       "source": "fxembed",
       "fingerprint": "2765e8b219c419c5c4d4720cff5bfe34493f6e7edbaf5de18ecf7443e2ef8fc1",
       "firstSeenAt": "2026-12-09T01:53:46.948Z",
-      "lastSeenAt": "2026-12-10T05:44:45.277Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -66,7 +500,7 @@
       "source": "fxembed",
       "fingerprint": "228ea6fe72c10ef6524482a9b29f8f212f414800b9a89262d54d4d9a5ece0720",
       "firstSeenAt": "2026-12-06T20:38:47.220Z",
-      "lastSeenAt": "2026-12-10T05:44:45.277Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -83,7 +517,7 @@
       "source": "fxembed",
       "fingerprint": "6d4d3f73caabfb860bd1baba9e7ca23e49cea9b829186fc6bc22d029ab106833",
       "firstSeenAt": "2026-12-06T20:38:47.220Z",
-      "lastSeenAt": "2026-12-10T05:44:45.277Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -100,7 +534,7 @@
       "source": "fxembed",
       "fingerprint": "e7a53ac9e0812ab2bace93834d89d8296f7d7b161b9a058fb69fbe73e9b41b2a",
       "firstSeenAt": "2026-12-06T20:38:47.220Z",
-      "lastSeenAt": "2026-12-10T05:44:45.277Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -117,7 +551,7 @@
       "source": "fxembed",
       "fingerprint": "7288df187fefa7f7b77049e6518d0f2208e267c508731fd93d73b03b5d8e708f",
       "firstSeenAt": "2026-12-06T20:38:47.220Z",
-      "lastSeenAt": "2026-12-10T05:44:45.277Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -134,7 +568,7 @@
       "source": "fxembed",
       "fingerprint": "f6987b60101ee58f902914ebb5fba5c7bcf9fb0fa0b636f7bb0fefc0a0da0a81",
       "firstSeenAt": "2026-12-06T02:23:13.864Z",
-      "lastSeenAt": "2026-12-10T05:44:45.277Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -151,7 +585,7 @@
       "source": "fxembed",
       "fingerprint": "2facf47917a7189d4dbe9c5014d73ede60fbf54ab798ec1b881aab707223f072",
       "firstSeenAt": "2026-12-06T02:23:13.864Z",
-      "lastSeenAt": "2026-12-10T05:44:45.277Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -168,7 +602,7 @@
       "source": "fxembed",
       "fingerprint": "a1fb50b51b3d3133c88a556667f35841599727db2926dc4388ce6b71e2b038a0",
       "firstSeenAt": "2026-12-04T10:17:27.786Z",
-      "lastSeenAt": "2026-12-10T05:44:45.277Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -197,7 +631,7 @@
       "source": "fxembed",
       "fingerprint": "1f7a5f76dbb440978a363d883ee3f8a5c4d659e0cad6be36e7efd615db3a741e",
       "firstSeenAt": "2026-12-04T10:17:27.786Z",
-      "lastSeenAt": "2026-12-10T05:44:45.277Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -214,7 +648,7 @@
       "source": "fxembed",
       "fingerprint": "9710f1c84cd6b18e5af15069fdbb6b698ad212366ad7dbdb477788362e948fb3",
       "firstSeenAt": "2026-12-04T10:17:27.786Z",
-      "lastSeenAt": "2026-12-10T05:44:45.277Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": "2026-12-08T03:35:12.205Z"
     },
     {
@@ -231,7 +665,7 @@
       "source": "fxembed",
       "fingerprint": "d355ddf8da5447e782fb4449984c8665fa209825650010ab936d014ec8b4cf05",
       "firstSeenAt": "2026-12-03T19:35:18.222Z",
-      "lastSeenAt": "2026-12-10T05:44:45.277Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -248,7 +682,7 @@
       "source": "fxembed",
       "fingerprint": "e7d9be1d627570d695a6acf63e1a4a75dab44c003c1abbc352ef71f73b151e71",
       "firstSeenAt": "2026-12-03T19:35:18.222Z",
-      "lastSeenAt": "2026-12-10T05:44:45.277Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -265,7 +699,7 @@
       "source": "fxembed",
       "fingerprint": "6d15bc8cfc62a889f48b7814bad6f77c3b3a12ec5b6b1dbbe3e28faed5601fba",
       "firstSeenAt": "2026-12-03T19:35:18.222Z",
-      "lastSeenAt": "2026-12-10T05:44:45.277Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -282,7 +716,7 @@
       "source": "fxembed",
       "fingerprint": "ad0af6a10ad3e9ab19532a037db8484f6a72008688c80849fabfba6d7d45e21f",
       "firstSeenAt": "2026-12-03T19:35:18.222Z",
-      "lastSeenAt": "2026-12-10T05:44:45.277Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -299,7 +733,7 @@
       "source": "fxembed",
       "fingerprint": "03633d74d053e878bc3768c6c3ed517085f7e09258274cc581730fc664ac2659",
       "firstSeenAt": "2026-12-03T19:35:18.222Z",
-      "lastSeenAt": "2026-12-10T05:44:45.277Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -328,7 +762,7 @@
       "source": "fxembed",
       "fingerprint": "6529f99d8fd8f35d236d87f70379c767768011e34b7c5449eed72656b2f407f2",
       "firstSeenAt": "2026-12-03T19:35:18.222Z",
-      "lastSeenAt": "2026-12-10T05:44:45.277Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -345,7 +779,7 @@
       "source": "fxembed",
       "fingerprint": "d8af89b45c62981151264f0e9ff6323f1ca6ab8f00e4d03bd23d4e0cf0959084",
       "firstSeenAt": "2026-12-02T17:30:26.360Z",
-      "lastSeenAt": "2026-12-10T05:44:45.277Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -362,7 +796,7 @@
       "source": "fxembed",
       "fingerprint": "9783d96d2dfd65c0875baecfa29443fcad95f468b7a9dfcd802dd795eecbc28b",
       "firstSeenAt": "2026-12-02T17:30:26.360Z",
-      "lastSeenAt": "2026-12-09T14:59:00.516Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -379,7 +813,7 @@
       "source": "fxembed",
       "fingerprint": "b6f94df36bf733b0b87d483376af4aaf566d2de009da046686929d908ce42376",
       "firstSeenAt": "2026-12-02T17:30:26.360Z",
-      "lastSeenAt": "2026-12-09T14:59:00.516Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -408,7 +842,7 @@
       "source": "fxembed",
       "fingerprint": "42c51ed1ef5849064612957f08b0b5f79e1b3cdc2fba2695fbdf8538be825b47",
       "firstSeenAt": "2026-12-02T17:30:26.360Z",
-      "lastSeenAt": "2026-12-09T14:59:00.516Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -425,7 +859,7 @@
       "source": "fxembed",
       "fingerprint": "aa0925d07bb68387385e6de06b9cb5b3c6fa4b373552b9932466266bb661048e",
       "firstSeenAt": "2026-12-02T17:30:26.360Z",
-      "lastSeenAt": "2026-12-09T14:59:00.516Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -442,7 +876,7 @@
       "source": "fxembed",
       "fingerprint": "2efbd6bc32216ae5a6d1f7e97f22332b96442f417ef9f32f371f8e0f1c88ea09",
       "firstSeenAt": "2026-12-02T17:30:26.360Z",
-      "lastSeenAt": "2026-12-09T14:59:00.516Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -459,7 +893,7 @@
       "source": "fxembed",
       "fingerprint": "17c80108b02dc1b095ee3db0fa51cc3430d936174fe8a4dc3afd778ac5d9a33a",
       "firstSeenAt": "2026-12-02T17:30:26.360Z",
-      "lastSeenAt": "2026-12-09T14:59:00.516Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -476,7 +910,7 @@
       "source": "fxembed",
       "fingerprint": "f9b505b2a96b999f7448c9a35fd00dc92d86e9c9d105e6a21c2b81cd9f3e67d3",
       "firstSeenAt": "2026-12-02T17:30:26.360Z",
-      "lastSeenAt": "2026-12-09T14:59:00.516Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -493,7 +927,7 @@
       "source": "fxembed",
       "fingerprint": "b8a4dab16a4f94b063c59a4b2bf490b43b39b0d7bc01563ea0d902d4fa9e3852",
       "firstSeenAt": "2026-12-02T17:30:26.360Z",
-      "lastSeenAt": "2026-12-09T14:59:00.516Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -510,7 +944,7 @@
       "source": "fxembed",
       "fingerprint": "b803a7ff7d874ccdba72adbf3549200273ab0c27d6fcd49bac8480be4ab8c3af",
       "firstSeenAt": "2026-12-02T17:30:26.360Z",
-      "lastSeenAt": "2026-12-09T14:59:00.516Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -527,7 +961,7 @@
       "source": "fxembed",
       "fingerprint": "b496fd9ff84aafa0dd4dbdb54ca41fbce60ed89159d1ffcdf05db6c49040d6c6",
       "firstSeenAt": "2026-12-02T17:30:26.360Z",
-      "lastSeenAt": "2026-12-09T14:59:00.516Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -544,7 +978,7 @@
       "source": "fxembed",
       "fingerprint": "a7fa81dc292d5c974ae7821d823ccd9e21436b465112ffdfd11849331294b639",
       "firstSeenAt": "2026-12-02T17:30:26.360Z",
-      "lastSeenAt": "2026-12-09T14:59:00.516Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -561,7 +995,7 @@
       "source": "fxembed",
       "fingerprint": "122692e5cc74d320586b7fcb70cb3803031901b4d456124537a8297eaea8acb4",
       "firstSeenAt": "2026-12-02T17:30:26.360Z",
-      "lastSeenAt": "2026-12-09T14:59:00.516Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -578,7 +1012,7 @@
       "source": "fxembed",
       "fingerprint": "a5eaacb9fa1f47368e84e895c32f1760e3d2b38d821ea994d7d6abc3b0df73ae",
       "firstSeenAt": "2026-12-02T17:30:26.360Z",
-      "lastSeenAt": "2026-12-09T14:59:00.516Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -607,7 +1041,7 @@
       "source": "fxembed",
       "fingerprint": "659598d8dac04c8b3600d5f51846c06f9228c3e1a982b5babc7414751282e2cd",
       "firstSeenAt": "2026-12-02T17:30:26.360Z",
-      "lastSeenAt": "2026-12-09T14:59:00.516Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -624,7 +1058,7 @@
       "source": "fxembed",
       "fingerprint": "3087da3e1fd6b83939613a850017db7cf4b6b15c18e2469764af6b4b1c222bfc",
       "firstSeenAt": "2026-11-26T09:37:41.364Z",
-      "lastSeenAt": "2026-12-09T14:59:00.516Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -641,7 +1075,7 @@
       "source": "fxembed",
       "fingerprint": "f096c033061b9f3e484444382bf27f51a2d07affdd801464eecbb7e1d17525a0",
       "firstSeenAt": "2026-11-26T09:37:41.364Z",
-      "lastSeenAt": "2026-12-09T14:59:00.516Z",
+      "lastSeenAt": "2026-12-12T05:55:47.031Z",
       "editedAt": null
     },
     {
@@ -7656,14 +8090,14 @@
       "editedAt": null
     }
   ],
-  "cursor": "2130890565025968208",
-  "lastAttemptAt": "2026-12-11T12:04:26.627Z",
-  "lastSuccessAt": "2026-12-10T05:44:45.277Z",
-  "status": "error",
-  "error": "免费来源返回 HTTP 404",
+  "cursor": "2131605063332397160",
+  "lastAttemptAt": "2026-12-12T05:55:47.031Z",
+  "lastSuccessAt": "2026-12-12T05:55:47.031Z",
+  "status": "ok",
+  "error": null,
   "collection": {
-    "pages": 2,
-    "requests": 3,
-    "fetched": 19
+    "pages": 3,
+    "requests": 4,
+    "fetched": 57
   }
 }
