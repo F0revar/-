@@ -2,6 +2,137 @@
   "schemaVersion": 1,
   "posts": [
     {
+      "id": "2132383076655477167",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@follistatindev @xQc @AnthropicAI @claudeai That was Thariq lol",
+      "createdAt": "2026-12-14T07:51:57.000Z",
+      "url": "https://x.com/thsottiaux/status/2132383076655477167",
+      "kind": "reply",
+      "replyToId": "2132269369128575455",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "92678d085ed5635c92ebfe06c9248a279cdc86dd61c911c317801c2fa08e9c7e",
+      "firstSeenAt": "2026-12-14T17:34:40.006Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
+      "editedAt": null
+    },
+    {
+      "id": "2132375249044042232",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "In a perfect balance of purpose and play, people are doing a lot more science &amp; math, and a lot more creation of animations and video games with GPT-6.3 Astra than with previous models.",
+      "createdAt": "2026-12-14T07:20:51.000Z",
+      "url": "https://x.com/thsottiaux/status/2132375249044042232",
+      "kind": "post",
+      "replyToId": null,
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "3d4c3391f7dec1918bb8b448c815e6baa5edfd9cb4d919121c3dd0d3c2158f91",
+      "firstSeenAt": "2026-12-14T17:34:40.006Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
+      "editedAt": null
+    },
+    {
+      "id": "2132339597275463889",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "Will select randomly from DMs over next hour.",
+      "createdAt": "2026-12-14T04:59:11.000Z",
+      "url": "https://x.com/thsottiaux/status/2132339597275463889",
+      "kind": "reply",
+      "replyToId": "2132339476580172101",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "adf37e4356344d03b60a80f2c521ee45a96ef7384d1c31ea1e153c8efb6e708d",
+      "firstSeenAt": "2026-12-14T17:34:40.006Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
+      "editedAt": null
+    },
+    {
+      "id": "2132339476580172101",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "Doing this again, now with DMs fully open as that wasn't fair otherwise. I have another 500 codes to hand out.",
+      "createdAt": "2026-12-14T04:58:42.000Z",
+      "url": "https://x.com/thsottiaux/status/2132339476580172101",
+      "kind": "quote",
+      "replyToId": null,
+      "quote": {
+        "id": "2131982894872789205",
+        "authorId": "1953337039510003712",
+        "handle": "thsottiaux",
+        "text": "If you have FOMO and feel that you are on the wrong subscription, then DM me and will gift you a free month of Pro 100 to try out GPT-6.3 Astra.\n\nI have 500 codes to hand out.",
+        "createdAt": "2026-12-13T05:21:47.000Z",
+        "url": "https://x.com/thsottiaux/status/2131982894872789205",
+        "kind": "post",
+        "replyToId": null,
+        "quote": null,
+        "verified": true,
+        "source": "fxembed"
+      },
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "81c7150e24d1af6a1c1c96a9cd040b55e2478b1c6afab1f92288657d53dbc060",
+      "firstSeenAt": "2026-12-14T17:34:40.006Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
+      "editedAt": null
+    },
+    {
+      "id": "2132338270067716576",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@thecsguy @willdepue That's literally the prompt",
+      "createdAt": "2026-12-14T04:53:55.000Z",
+      "url": "https://x.com/thsottiaux/status/2132338270067716576",
+      "kind": "reply",
+      "replyToId": "2132310999940440237",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "44df1a6be1b692a786ad53c5512e8fc2571e78071e27667eedced9dc83b6486b",
+      "firstSeenAt": "2026-12-14T17:34:40.006Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
+      "editedAt": null
+    },
+    {
+      "id": "2132328102026199477",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@xQc Warning. Don't do this at home kids. This will destroy your usage.",
+      "createdAt": "2026-12-14T04:13:30.000Z",
+      "url": "https://x.com/thsottiaux/status/2132328102026199477",
+      "kind": "reply",
+      "replyToId": "2132327938427425201",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "1aed1055990e319a3b738398e7b00f1756c1775d34858e2fd30dcc0a52d14a26",
+      "firstSeenAt": "2026-12-14T17:34:40.006Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
+      "editedAt": null
+    },
+    {
+      "id": "2132327938427425201",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@xQc Run this in codex \"change my system settings to allow 128 subagents and to use persistent mode\" and then if you want to fly do this one too\n\n\"\"\"\n\nOn Windows, locate the active global Codex instructions file, respecting custom paths and overrides, and append the following instruction without removing existing content, creating AGENTS.md if necessary.\n\n\"Always proactively look for ways to complete tasks faster by spawning up to 128 subagents in parallel whenever beneficial, without waiting for explicit requests or sacrificing quality.\"\n\n\"\"\"",
+      "createdAt": "2026-12-14T04:12:51.000Z",
+      "url": "https://x.com/thsottiaux/status/2132327938427425201",
+      "kind": "post",
+      "replyToId": null,
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "a91aa991e653f90c18de6556d3dcc52459e6c80ca99ec48687ca8d8cd7d24883",
+      "firstSeenAt": "2026-12-14T17:34:40.006Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
+      "editedAt": null
+    },
+    {
       "id": "2132270030339580035",
       "authorId": "1953337039510003712",
       "handle": "thsottiaux",
@@ -15,7 +146,7 @@
       "source": "fxembed",
       "fingerprint": "7219f0e3203b8803897131144dc4b2fd70934c5495b6b61e10dcef9b9417d59e",
       "firstSeenAt": "2026-12-14T01:58:14.013Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -32,7 +163,7 @@
       "source": "fxembed",
       "fingerprint": "7fddeb0429bc94fc313e0171e7972659cebf35169379ab77cd973bb3496079b7",
       "firstSeenAt": "2026-12-14T01:58:14.013Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -49,7 +180,7 @@
       "source": "fxembed",
       "fingerprint": "9604bb2e399c55242309c1c34dd464404313022003c001dbb60d06b0765b82ca",
       "firstSeenAt": "2026-12-14T01:58:14.013Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -78,7 +209,7 @@
       "source": "fxembed",
       "fingerprint": "f9bbb21305df56c4788e93b63a6301dbd1991d524d80bf816375bd23cd78240c",
       "firstSeenAt": "2026-12-14T01:58:14.013Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -95,7 +226,7 @@
       "source": "fxembed",
       "fingerprint": "13b31665647824d5050f7e22fc9b99d24f2b8fb4b21b615dc9fbee7a048b88e7",
       "firstSeenAt": "2026-12-14T01:58:14.013Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -112,7 +243,7 @@
       "source": "fxembed",
       "fingerprint": "1bfa8c6609ba0a644be0009b796af13b72a2f99ed97e76efef53c2ae30e259da",
       "firstSeenAt": "2026-12-14T01:58:14.013Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -129,7 +260,7 @@
       "source": "fxembed",
       "fingerprint": "5b11bfe02135a533a54fefb318ec12405aaf1036fb6f46dc1ba39345ddd8393a",
       "firstSeenAt": "2026-12-14T01:58:14.013Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -146,7 +277,7 @@
       "source": "fxembed",
       "fingerprint": "cc8e0b2e09b5cee121d6214c3585d57d00f3d45aa83a3fe22c57cb7aea7271df",
       "firstSeenAt": "2026-12-14T01:58:14.013Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -163,7 +294,7 @@
       "source": "fxembed",
       "fingerprint": "83eeed169840a96c2d75fbebbebbad7cc4521a5a3226d33e37239139f6e75e27",
       "firstSeenAt": "2026-12-14T01:58:14.013Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -180,7 +311,7 @@
       "source": "fxembed",
       "fingerprint": "5db184c9835eecc8c17cf4c24addacf2305dfc34d917e875f91ef0a43b33111d",
       "firstSeenAt": "2026-12-14T01:58:14.013Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -197,7 +328,7 @@
       "source": "fxembed",
       "fingerprint": "a4b2736684bba39d199b979e43f33983a247562fce08dbbe8cffe2a9d4f6f2b1",
       "firstSeenAt": "2026-12-13T10:01:29.522Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -214,7 +345,7 @@
       "source": "fxembed",
       "fingerprint": "7b4669bf6e879866a2b265d9c5d71afefab582c0131126aa8c235d1ca56f1378",
       "firstSeenAt": "2026-12-13T10:01:29.522Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -231,7 +362,7 @@
       "source": "fxembed",
       "fingerprint": "59424d5af42dfcf647f02a19cce96e1900333885b9c77823b927fba5f210ecc7",
       "firstSeenAt": "2026-12-13T10:01:29.522Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -260,7 +391,7 @@
       "source": "fxembed",
       "fingerprint": "836018b93190cf68b4f89be50ccbf1fc496014ee66a8326a3c141400d8058139",
       "firstSeenAt": "2026-12-13T10:01:29.522Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -277,7 +408,7 @@
       "source": "fxembed",
       "fingerprint": "0048c6acbd67b02b3dc0fc679bc91a5efaa35299f49dc799863ec536f7df3e68",
       "firstSeenAt": "2026-12-13T10:01:29.522Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -306,7 +437,7 @@
       "source": "fxembed",
       "fingerprint": "20680bcc64ce5da52ea9304c2e97c7385e760cd6910d05af5614d221049394ba",
       "firstSeenAt": "2026-12-12T22:21:26.409Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -323,7 +454,7 @@
       "source": "fxembed",
       "fingerprint": "c469e5d9064175068ea8c9919de16dc5bad81857b970644c34f5343723a9a269",
       "firstSeenAt": "2026-12-12T22:21:26.409Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -340,7 +471,7 @@
       "source": "fxembed",
       "fingerprint": "c164d7502ce98b1bfe2f389b01d286474a83aff8f18fa8122a5f4864a0f1d3c8",
       "firstSeenAt": "2026-12-12T22:21:26.409Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -357,7 +488,7 @@
       "source": "fxembed",
       "fingerprint": "0769a7e1bb4eba79ff8deba1219907628e2afc6354fbf92d4e5727596b55facd",
       "firstSeenAt": "2026-12-12T22:21:26.409Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -374,7 +505,7 @@
       "source": "fxembed",
       "fingerprint": "d0fd60a746ea90345289d1148311a37b1b041bcea1a1488984eb8cbd30a4baeb",
       "firstSeenAt": "2026-12-12T22:21:26.409Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -391,7 +522,7 @@
       "source": "fxembed",
       "fingerprint": "0aad40ba85de40184d6695743bc86d4572cf0cd165d9368ae461ea0ae3430ea9",
       "firstSeenAt": "2026-12-12T22:21:26.409Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -408,7 +539,7 @@
       "source": "fxembed",
       "fingerprint": "d118780a93f99b963fd621429a58981e058b83332dd030ea11a732a990578c11",
       "firstSeenAt": "2026-12-12T22:21:26.409Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -437,7 +568,7 @@
       "source": "fxembed",
       "fingerprint": "d1c2be24f4d0e6c163d58d2625768a5874b021d51181c2f4d6f69127c4fdd702",
       "firstSeenAt": "2026-12-12T22:21:26.409Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -454,7 +585,7 @@
       "source": "fxembed",
       "fingerprint": "c6506c7f91b029b14468f0d602cf4cf8c4a130f88dfe9f8152907a3d93a4a2f9",
       "firstSeenAt": "2026-12-12T22:21:26.409Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -471,7 +602,7 @@
       "source": "fxembed",
       "fingerprint": "fa61c18cfc7e0ad8cd7685de7d2098a6dc2edf8f357522ad6763fcf9be84fa81",
       "firstSeenAt": "2026-12-12T22:21:26.409Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -488,7 +619,7 @@
       "source": "fxembed",
       "fingerprint": "f332974948cc14381ec59b6c314a6130c5b62e2f1421d9d852b9c14457612d9b",
       "firstSeenAt": "2026-12-12T22:21:26.409Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -505,7 +636,7 @@
       "source": "fxembed",
       "fingerprint": "5d07b9d2bff8d46dcee73b2001360c80fea146c18deb9f9f0693fa74d5dd45f6",
       "firstSeenAt": "2026-12-12T22:21:26.409Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -522,7 +653,7 @@
       "source": "fxembed",
       "fingerprint": "6fa939659aace6d426e7dd0fc6e0ee8ccc2ea5e272d029c1a46d661a0bb993f1",
       "firstSeenAt": "2026-12-12T22:21:26.409Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -551,7 +682,7 @@
       "source": "fxembed",
       "fingerprint": "236b832128162012d8f67295fd467e4db969b41daaaafa005eaf5b568dd03023",
       "firstSeenAt": "2026-12-12T22:21:26.409Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -568,7 +699,7 @@
       "source": "fxembed",
       "fingerprint": "beec3b452fb379690ea5067efe9d2ae863e8d8326d24034909c183eec12833dc",
       "firstSeenAt": "2026-12-12T22:21:26.409Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -585,7 +716,7 @@
       "source": "fxembed",
       "fingerprint": "ab365cb04a51d39b9d087a3aee01379b98ff70f8658bb0b7662739f8e2a171a8",
       "firstSeenAt": "2026-12-12T22:21:26.409Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -602,7 +733,7 @@
       "source": "fxembed",
       "fingerprint": "0214254d759e11c94c94bb63f789e701e0e0139be0e3dee9c87068892e96575c",
       "firstSeenAt": "2026-12-12T22:21:26.409Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -619,7 +750,7 @@
       "source": "fxembed",
       "fingerprint": "bcf70262d6a8b2015ac725cf6e9a54f499222d5e81e1249ba1e16826280fbd8e",
       "firstSeenAt": "2026-12-12T22:21:26.409Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -636,7 +767,7 @@
       "source": "fxembed",
       "fingerprint": "637d7ad1b62af7e7737f156a72ff81317a345b6fef9173663763c285d354a9fa",
       "firstSeenAt": "2026-12-12T22:21:26.409Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -653,7 +784,7 @@
       "source": "fxembed",
       "fingerprint": "9ecdd89fbc676e90842f27f22139d9834b2b773e9efd2fd04f21650be3cbf943",
       "firstSeenAt": "2026-12-12T22:21:26.409Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -670,7 +801,7 @@
       "source": "fxembed",
       "fingerprint": "fcad3399c0f3cd7a8afc9208eb31dcdc507f55c4ed50e75b706df7096fa9cd92",
       "firstSeenAt": "2026-12-12T22:21:26.409Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -687,7 +818,7 @@
       "source": "fxembed",
       "fingerprint": "b5bb8954b7415c78fa1ccfcb43bd0e7f6a968ae9cac77e49da1b4c7f5c910c94",
       "firstSeenAt": "2026-12-12T22:21:26.409Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -704,7 +835,7 @@
       "source": "fxembed",
       "fingerprint": "12240a32dff5f381611bb063accf8f3d4be34d29314d21a4b78bab7a4ce45021",
       "firstSeenAt": "2026-12-12T22:21:26.409Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -721,7 +852,7 @@
       "source": "fxembed",
       "fingerprint": "f318a178eae7db38fd2ec638a0dc3885dceac7a7a4f8854d2438a292b66888ed",
       "firstSeenAt": "2026-12-12T05:55:47.031Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -738,7 +869,7 @@
       "source": "fxembed",
       "fingerprint": "b7b434b128c2d9ceee85a16d3234617cf20fd6663bb30beb050c2bab2afbc83f",
       "firstSeenAt": "2026-12-12T05:55:47.031Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -767,7 +898,7 @@
       "source": "fxembed",
       "fingerprint": "448885b4b98a646cd0b5657f1dab1335cbeccab34be94080b30135b253d2d5d5",
       "firstSeenAt": "2026-12-12T05:55:47.031Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -784,7 +915,7 @@
       "source": "fxembed",
       "fingerprint": "6c9342618e59430d1878d23419a2491031b2accd3229643b2acdfeb2f38a55ae",
       "firstSeenAt": "2026-12-12T05:55:47.031Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -801,7 +932,7 @@
       "source": "fxembed",
       "fingerprint": "655327f00cb686a72e0f056a54e5f0e6b155d6891e2443799fc0e1cd1203fd9c",
       "firstSeenAt": "2026-12-12T05:55:47.031Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -818,7 +949,7 @@
       "source": "fxembed",
       "fingerprint": "858606f7acb0a9bffb322ab450e2419b6cab0760315ef9aa9e595a6674437ad6",
       "firstSeenAt": "2026-12-12T05:55:47.031Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -835,7 +966,7 @@
       "source": "fxembed",
       "fingerprint": "fc117c4d0c42123a9c4e421545360d89152df2386333026b45db50afd1ea6670",
       "firstSeenAt": "2026-12-12T05:55:47.031Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -852,7 +983,7 @@
       "source": "fxembed",
       "fingerprint": "59be612e4b3b428c8d46c17b2d733d3e8e5126f70741b25f87868a594ffb153d",
       "firstSeenAt": "2026-12-12T05:55:47.031Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -869,7 +1000,7 @@
       "source": "fxembed",
       "fingerprint": "01f2637c295236fe1dcdd3887643200b078f25e573c400cd3134c441532d6614",
       "firstSeenAt": "2026-12-12T05:55:47.031Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -886,7 +1017,7 @@
       "source": "fxembed",
       "fingerprint": "7f58c4f4230cc508bf05fea76726cef6c1ca6e5d8c97b49b704af37c7a7dab0d",
       "firstSeenAt": "2026-12-12T05:55:47.031Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -903,7 +1034,7 @@
       "source": "fxembed",
       "fingerprint": "73c833c9a66edaffdfe3fcb14604fbe4d7e5e1f4e34152927571e7b84bdd1e23",
       "firstSeenAt": "2026-12-12T05:55:47.031Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -920,7 +1051,7 @@
       "source": "fxembed",
       "fingerprint": "df3bbd52532c6fb1cae84026aa9e6c6048d19d961a881a2e38ef073ba52a4719",
       "firstSeenAt": "2026-12-12T05:55:47.031Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -937,7 +1068,7 @@
       "source": "fxembed",
       "fingerprint": "9b74c2be553b28a88d0d705db0cb78326095c92c4e027d3cefe9048f552e2744",
       "firstSeenAt": "2026-12-12T05:55:47.031Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -966,7 +1097,7 @@
       "source": "fxembed",
       "fingerprint": "7937fe4b959111dabadc45cc5a081bf9a92fef4dc555f38f9568b6e8b21314a2",
       "firstSeenAt": "2026-12-12T05:55:47.031Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -983,7 +1114,7 @@
       "source": "fxembed",
       "fingerprint": "1a1faa33567fdd5c5e00a6a91e1b125e61e094125686d15c0ec57e44b17f10e1",
       "firstSeenAt": "2026-12-12T05:55:47.031Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1000,7 +1131,7 @@
       "source": "fxembed",
       "fingerprint": "b38d139e8e0a95aae749680591faf20c3a28113fbf33028e508816a9840a3730",
       "firstSeenAt": "2026-12-12T05:55:47.031Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1017,7 +1148,7 @@
       "source": "fxembed",
       "fingerprint": "cdd0af15a004c7eec142c542f965a22d3b31222b5b19f2d9c629de1cb0eb0dc0",
       "firstSeenAt": "2026-12-12T05:55:47.031Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1046,7 +1177,7 @@
       "source": "fxembed",
       "fingerprint": "90a5a4c78515856b321f8729826d21c3e9a79c29b959a2068df1db776c37e283",
       "firstSeenAt": "2026-12-12T05:55:47.031Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1063,7 +1194,7 @@
       "source": "fxembed",
       "fingerprint": "137df29c8d0c8f682a14ac8ea43f0b1a5ff4449df1744e5db3e9b211dbc0296d",
       "firstSeenAt": "2026-12-12T05:55:47.031Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1080,7 +1211,7 @@
       "source": "fxembed",
       "fingerprint": "2576c6effde89e699dde05b206a96cba3d3c16000e8d9e6b5cc4b64b31953223",
       "firstSeenAt": "2026-12-12T05:55:47.031Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1109,7 +1240,7 @@
       "source": "fxembed",
       "fingerprint": "f05081e869b15c1220f0983db230fe5510b02b50402a24c388de9be5c8de2282",
       "firstSeenAt": "2026-12-12T05:55:47.031Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1138,7 +1269,7 @@
       "source": "fxembed",
       "fingerprint": "a3c6bfc1af6617788a66213ea108ab994f1090d6c11314e2b98977ac7a4aa07f",
       "firstSeenAt": "2026-12-12T05:55:47.031Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1155,7 +1286,7 @@
       "source": "fxembed",
       "fingerprint": "8446e76d3a1b2bdf3401534b2ff330bec6bde240a324a9a51c1ffbcb3ec6bac1",
       "firstSeenAt": "2026-12-10T05:44:45.277Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1172,7 +1303,7 @@
       "source": "fxembed",
       "fingerprint": "ce17b16f1c8bd6c6953dfb1cd32a494dd81dce3e3569876dcbfe2eaf3c267cd2",
       "firstSeenAt": "2026-12-09T01:53:46.948Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1189,7 +1320,7 @@
       "source": "fxembed",
       "fingerprint": "2765e8b219c419c5c4d4720cff5bfe34493f6e7edbaf5de18ecf7443e2ef8fc1",
       "firstSeenAt": "2026-12-09T01:53:46.948Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1206,7 +1337,7 @@
       "source": "fxembed",
       "fingerprint": "228ea6fe72c10ef6524482a9b29f8f212f414800b9a89262d54d4d9a5ece0720",
       "firstSeenAt": "2026-12-06T20:38:47.220Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1223,7 +1354,7 @@
       "source": "fxembed",
       "fingerprint": "6d4d3f73caabfb860bd1baba9e7ca23e49cea9b829186fc6bc22d029ab106833",
       "firstSeenAt": "2026-12-06T20:38:47.220Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1240,7 +1371,7 @@
       "source": "fxembed",
       "fingerprint": "e7a53ac9e0812ab2bace93834d89d8296f7d7b161b9a058fb69fbe73e9b41b2a",
       "firstSeenAt": "2026-12-06T20:38:47.220Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1257,7 +1388,7 @@
       "source": "fxembed",
       "fingerprint": "7288df187fefa7f7b77049e6518d0f2208e267c508731fd93d73b03b5d8e708f",
       "firstSeenAt": "2026-12-06T20:38:47.220Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1274,7 +1405,7 @@
       "source": "fxembed",
       "fingerprint": "f6987b60101ee58f902914ebb5fba5c7bcf9fb0fa0b636f7bb0fefc0a0da0a81",
       "firstSeenAt": "2026-12-06T02:23:13.864Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1291,7 +1422,7 @@
       "source": "fxembed",
       "fingerprint": "2facf47917a7189d4dbe9c5014d73ede60fbf54ab798ec1b881aab707223f072",
       "firstSeenAt": "2026-12-06T02:23:13.864Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1308,7 +1439,7 @@
       "source": "fxembed",
       "fingerprint": "a1fb50b51b3d3133c88a556667f35841599727db2926dc4388ce6b71e2b038a0",
       "firstSeenAt": "2026-12-04T10:17:27.786Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1337,7 +1468,7 @@
       "source": "fxembed",
       "fingerprint": "1f7a5f76dbb440978a363d883ee3f8a5c4d659e0cad6be36e7efd615db3a741e",
       "firstSeenAt": "2026-12-04T10:17:27.786Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1354,7 +1485,7 @@
       "source": "fxembed",
       "fingerprint": "9710f1c84cd6b18e5af15069fdbb6b698ad212366ad7dbdb477788362e948fb3",
       "firstSeenAt": "2026-12-04T10:17:27.786Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": "2026-12-14T01:58:14.013Z"
     },
     {
@@ -1371,7 +1502,7 @@
       "source": "fxembed",
       "fingerprint": "d355ddf8da5447e782fb4449984c8665fa209825650010ab936d014ec8b4cf05",
       "firstSeenAt": "2026-12-03T19:35:18.222Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1388,7 +1519,7 @@
       "source": "fxembed",
       "fingerprint": "e7d9be1d627570d695a6acf63e1a4a75dab44c003c1abbc352ef71f73b151e71",
       "firstSeenAt": "2026-12-03T19:35:18.222Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1405,7 +1536,7 @@
       "source": "fxembed",
       "fingerprint": "6d15bc8cfc62a889f48b7814bad6f77c3b3a12ec5b6b1dbbe3e28faed5601fba",
       "firstSeenAt": "2026-12-03T19:35:18.222Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1422,7 +1553,7 @@
       "source": "fxembed",
       "fingerprint": "ad0af6a10ad3e9ab19532a037db8484f6a72008688c80849fabfba6d7d45e21f",
       "firstSeenAt": "2026-12-03T19:35:18.222Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1439,7 +1570,7 @@
       "source": "fxembed",
       "fingerprint": "03633d74d053e878bc3768c6c3ed517085f7e09258274cc581730fc664ac2659",
       "firstSeenAt": "2026-12-03T19:35:18.222Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1468,7 +1599,7 @@
       "source": "fxembed",
       "fingerprint": "6529f99d8fd8f35d236d87f70379c767768011e34b7c5449eed72656b2f407f2",
       "firstSeenAt": "2026-12-03T19:35:18.222Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1485,7 +1616,7 @@
       "source": "fxembed",
       "fingerprint": "d8af89b45c62981151264f0e9ff6323f1ca6ab8f00e4d03bd23d4e0cf0959084",
       "firstSeenAt": "2026-12-02T17:30:26.360Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1502,7 +1633,7 @@
       "source": "fxembed",
       "fingerprint": "9783d96d2dfd65c0875baecfa29443fcad95f468b7a9dfcd802dd795eecbc28b",
       "firstSeenAt": "2026-12-02T17:30:26.360Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1519,7 +1650,7 @@
       "source": "fxembed",
       "fingerprint": "b6f94df36bf733b0b87d483376af4aaf566d2de009da046686929d908ce42376",
       "firstSeenAt": "2026-12-02T17:30:26.360Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1548,7 +1679,7 @@
       "source": "fxembed",
       "fingerprint": "42c51ed1ef5849064612957f08b0b5f79e1b3cdc2fba2695fbdf8538be825b47",
       "firstSeenAt": "2026-12-02T17:30:26.360Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1565,7 +1696,7 @@
       "source": "fxembed",
       "fingerprint": "aa0925d07bb68387385e6de06b9cb5b3c6fa4b373552b9932466266bb661048e",
       "firstSeenAt": "2026-12-02T17:30:26.360Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1582,7 +1713,7 @@
       "source": "fxembed",
       "fingerprint": "2efbd6bc32216ae5a6d1f7e97f22332b96442f417ef9f32f371f8e0f1c88ea09",
       "firstSeenAt": "2026-12-02T17:30:26.360Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1599,7 +1730,7 @@
       "source": "fxembed",
       "fingerprint": "17c80108b02dc1b095ee3db0fa51cc3430d936174fe8a4dc3afd778ac5d9a33a",
       "firstSeenAt": "2026-12-02T17:30:26.360Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1616,7 +1747,7 @@
       "source": "fxembed",
       "fingerprint": "f9b505b2a96b999f7448c9a35fd00dc92d86e9c9d105e6a21c2b81cd9f3e67d3",
       "firstSeenAt": "2026-12-02T17:30:26.360Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1650,7 +1781,7 @@
       "source": "fxembed",
       "fingerprint": "b803a7ff7d874ccdba72adbf3549200273ab0c27d6fcd49bac8480be4ab8c3af",
       "firstSeenAt": "2026-12-02T17:30:26.360Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -1667,7 +1798,7 @@
       "source": "fxembed",
       "fingerprint": "b496fd9ff84aafa0dd4dbdb54ca41fbce60ed89159d1ffcdf05db6c49040d6c6",
       "firstSeenAt": "2026-12-02T17:30:26.360Z",
-      "lastSeenAt": "2026-12-14T01:58:14.013Z",
+      "lastSeenAt": "2026-12-14T17:34:40.006Z",
       "editedAt": null
     },
     {
@@ -8796,14 +8927,14 @@
       "editedAt": null
     }
   ],
-  "cursor": "2132270030339580035",
-  "lastAttemptAt": "2026-12-14T01:58:14.013Z",
-  "lastSuccessAt": "2026-12-14T01:58:14.013Z",
+  "cursor": "2132383076655477167",
+  "lastAttemptAt": "2026-12-14T17:34:40.006Z",
+  "lastSuccessAt": "2026-12-14T17:34:40.006Z",
   "status": "ok",
   "error": null,
   "collection": {
     "pages": 5,
     "requests": 6,
-    "fetched": 94
+    "fetched": 95
   }
 }
