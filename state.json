@@ -9292,10 +9292,10 @@
     }
   ],
   "cursor": "2132596901283504283",
-  "lastAttemptAt": "2026-12-15T14:02:19.891Z",
+  "lastAttemptAt": "2026-12-16T06:59:35.954Z",
   "lastSuccessAt": "2026-12-15T14:02:19.891Z",
-  "status": "ok",
-  "error": null,
+  "status": "error",
+  "error": "免费来源返回 HTTP 404",
   "collection": {
     "pages": 5,
     "requests": 6,
