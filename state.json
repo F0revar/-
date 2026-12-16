@@ -9292,10 +9292,10 @@
     }
   ],
   "cursor": "2132596901283504283",
-  "lastAttemptAt": "2026-12-16T06:59:35.954Z",
+  "lastAttemptAt": "2026-12-16T18:02:00.156Z",
   "lastSuccessAt": "2026-12-15T14:02:19.891Z",
   "status": "error",
-  "error": "免费来源返回 HTTP 404",
+  "error": "上游分页游标重复；保留原检查点",
   "collection": {
     "pages": 5,
     "requests": 6,
