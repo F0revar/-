@@ -9479,10 +9479,10 @@
     }
   ],
   "cursor": "2133473420990136781",
-  "lastAttemptAt": "2026-12-17T19:04:39.097Z",
+  "lastAttemptAt": "2026-12-17T22:51:28.573Z",
   "lastSuccessAt": "2026-12-17T19:04:39.097Z",
-  "status": "ok",
-  "error": null,
+  "status": "error",
+  "error": "免费来源返回 HTTP 404",
   "collection": {
     "pages": 3,
     "requests": 4,
