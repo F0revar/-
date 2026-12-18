@@ -9525,10 +9525,10 @@
     }
   ],
   "cursor": "2133735828254077216",
-  "lastAttemptAt": "2026-12-18T02:26:49.688Z",
+  "lastAttemptAt": "2026-12-18T09:45:39.068Z",
   "lastSuccessAt": "2026-12-18T02:26:49.688Z",
-  "status": "ok",
-  "error": null,
+  "status": "error",
+  "error": "免费来源返回 HTTP 500",
   "collection": {
     "pages": 2,
     "requests": 3,
