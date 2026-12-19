@@ -9639,10 +9639,10 @@
     }
   ],
   "cursor": "2134015428137558171",
-  "lastAttemptAt": "2026-12-19T00:37:02.813Z",
+  "lastAttemptAt": "2026-12-19T06:22:31.705Z",
   "lastSuccessAt": "2026-12-19T00:37:02.813Z",
-  "status": "ok",
-  "error": null,
+  "status": "error",
+  "error": "免费来源返回 HTTP 404",
   "collection": {
     "pages": 2,
     "requests": 3,
