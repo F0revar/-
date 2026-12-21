@@ -9896,10 +9896,10 @@
     }
   ],
   "cursor": "2134458442261926340",
-  "lastAttemptAt": "2026-12-20T22:30:24.368Z",
+  "lastAttemptAt": "2026-12-21T02:15:27.637Z",
   "lastSuccessAt": "2026-12-20T18:31:50.513Z",
   "status": "error",
-  "error": "免费来源返回 HTTP 404",
+  "error": "免费来源返回 HTTP 500",
   "collection": {
     "pages": 3,
     "requests": 4,
