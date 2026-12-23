@@ -10328,10 +10328,10 @@
     }
   ],
   "cursor": "2135615064686363040",
-  "lastAttemptAt": "2026-12-23T17:55:32.568Z",
+  "lastAttemptAt": "2026-12-23T23:07:36.183Z",
   "lastSuccessAt": "2026-12-23T17:55:32.568Z",
-  "status": "ok",
-  "error": null,
+  "status": "error",
+  "error": "免费来源返回 HTTP 404",
   "collection": {
     "pages": 3,
     "requests": 4,
