@@ -10721,10 +10721,10 @@
     }
   ],
   "cursor": "2136951193494839677",
-  "lastAttemptAt": "2026-12-26T22:50:03.573Z",
+  "lastAttemptAt": "2026-12-27T02:39:13.114Z",
   "lastSuccessAt": "2026-12-26T22:50:03.573Z",
-  "status": "ok",
-  "error": null,
+  "status": "error",
+  "error": "免费来源返回 HTTP 500",
   "collection": {
     "pages": 2,
     "requests": 3,
