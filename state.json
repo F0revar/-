@@ -10886,10 +10886,10 @@
     }
   ],
   "cursor": "2137338978378641753",
-  "lastAttemptAt": "2026-12-28T02:53:27.730Z",
+  "lastAttemptAt": "2026-12-28T11:44:03.350Z",
   "lastSuccessAt": "2026-12-28T02:53:27.730Z",
-  "status": "ok",
-  "error": null,
+  "status": "error",
+  "error": "免费来源返回 HTTP 500",
   "collection": {
     "pages": 3,
     "requests": 4,
