@@ -11068,10 +11068,10 @@
     }
   ],
   "cursor": "2138087855608275015",
-  "lastAttemptAt": "2026-12-30T23:42:00.499Z",
+  "lastAttemptAt": "2026-12-31T06:38:29.179Z",
   "lastSuccessAt": "2026-12-30T01:57:07.682Z",
   "status": "error",
-  "error": "免费来源返回 HTTP 404",
+  "error": "上游分页游标重复；保留原检查点",
   "collection": {
     "pages": 2,
     "requests": 3,
