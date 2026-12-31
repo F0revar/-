@@ -2,6 +2,363 @@
   "schemaVersion": 1,
   "posts": [
     {
+      "id": "2138708920264990785",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "Great questions. Let me go through them one by one\n\n> You mentioned the data reached your servers but went unused. Was that data retained anywhere, including logs or backups? And will previously collected data be permanently deleted?\n\nData was stored without processing. All data that unintentionally made it to our servers is in the process of being deleted and that deletion will be completed today.\n\n> Also, when did OpenAI first become aware of this issue?\n\nWe became aware of it a couple of hours ago some time after 7:30am, after which the investigation immediately started to understand the issue. We receive a too many GitHub issues to go through, but I am looking with the team for better ways to surface issues filed that are related to privacy & security.\n\n> Given that this dates back to June, will affected users be able to determine what information was collected from their machines?\n\nWe're deleting the data that made it to the servers by mistake and will not retain the data or any information about the data itself, which means that we won't be able to provide this information.",
+      "createdAt": "2026-12-31T18:48:36.000Z",
+      "url": "https://x.com/thsottiaux/status/2138708920264990785",
+      "kind": "reply",
+      "replyToId": "2138706227781632091",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "d338e4c040367d2297a97adb1a8d1fd6b0056ce5cbe7403e856e06d5f944d3b8",
+      "firstSeenAt": "2026-12-31T21:53:58.838Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
+      "editedAt": null
+    },
+    {
+      "id": "2138705787627417750",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@danyafobead This is not the right time for jokes, but it is a good one.",
+      "createdAt": "2026-12-31T18:36:09.000Z",
+      "url": "https://x.com/thsottiaux/status/2138705787627417750",
+      "kind": "reply",
+      "replyToId": "2138705273321578730",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "20b56acd75e94ad2462e7b544ad1f220699a0a5f7f102a21694b6edae7e7c9cc",
+      "firstSeenAt": "2026-12-31T21:53:58.838Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
+      "editedAt": null
+    },
+    {
+      "id": "2138705110570336332",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "On https://t.co/zSr65Ut903\n\nFirst, if you have training turned off in Codex, we don’t use your data to train our models. We enforce this on the server, regardless of what the client sends us. We’ve confirmed that this was respected here as well.\n\nNow, about the Git diffs. I just went through the code with the team. In June, we shipped a bug in the Codex app that caused it to send local code changes after a turn to our servers even when analytics was turned off. The code that handles Git diffs after a turn took a different path from the rest of our analytics and missed the relevant checks. The data reaches the servers, after which it goes unused. Overall, that’s a pretty unfortunate mistake and isn’t what you would expect to happen.\n\nWe’ve disabled the feature and deployed a server-side change to discard these events. We’re also refactoring how we handle these settings so individual features can’t accidentally bypass them.\n\nAs part of this, we’ll do an audit to see if we’ve missed anything else and will follow-up with publication of the list of analytics that is intended to be collected when the settings is on. Our intent here is that you can disable all data collection outside of what’s strictly necessary for the normal functioning of the agent.",
+      "createdAt": "2026-12-31T18:33:28.000Z",
+      "url": "https://x.com/thsottiaux/status/2138705110570336332",
+      "kind": "post",
+      "replyToId": null,
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "ce63779c33940d97416becdff0fca173c5da09f3cae73c5da2b9bd37b09d360c",
+      "firstSeenAt": "2026-12-31T21:53:58.838Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
+      "editedAt": null
+    },
+    {
+      "id": "2138543053027909717",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@rileybrown @OpenAI @JustinBleuel Dream team",
+      "createdAt": "2026-12-31T07:49:30.000Z",
+      "url": "https://x.com/thsottiaux/status/2138543053027909717",
+      "kind": "reply",
+      "replyToId": "2138528062878671078",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "e9ecb87acf394186df2c738d1d91e362ccce6129d78c4809d3fc5d158a971c34",
+      "firstSeenAt": "2026-12-31T21:53:58.838Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
+      "editedAt": null
+    },
+    {
+      "id": "2138509895813218755",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@Cowsep Also, used to love watching your stream. Thanks for all the great hours of fun.",
+      "createdAt": "2026-12-31T05:37:45.000Z",
+      "url": "https://x.com/thsottiaux/status/2138509895813218755",
+      "kind": "reply",
+      "replyToId": "2138509638547222619",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "93a1efd4be1234599b3e1985552f5317b82717847740b22c35675078c4112564",
+      "firstSeenAt": "2026-12-31T21:53:58.838Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
+      "editedAt": null
+    },
+    {
+      "id": "2138509638547222619",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@Cowsep Tomorrow = Reset",
+      "createdAt": "2026-12-31T05:36:44.000Z",
+      "url": "https://x.com/thsottiaux/status/2138509638547222619",
+      "kind": "reply",
+      "replyToId": "2138489810193146206",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "08fe698421c7cde18e09967941063d66f27aea4d2c1f52175edea6b3b0745063",
+      "firstSeenAt": "2026-12-31T21:53:58.838Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
+      "editedAt": null
+    },
+    {
+      "id": "2138490146693820855",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@LDT0545 it’s okay tobi",
+      "createdAt": "2026-12-31T04:19:16.000Z",
+      "url": "https://x.com/thsottiaux/status/2138490146693820855",
+      "kind": "reply",
+      "replyToId": "2138489153817887188",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "f27bdf398640a40efabd117ffe74f90da89e4ce11956abd74e62cfddf342e324",
+      "firstSeenAt": "2026-12-31T21:53:58.838Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
+      "editedAt": null
+    },
+    {
+      "id": "2138488687654748540",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "I want to say that we’re sorry.\n\nThe amount of stuff we shipped in December is something we should have been way more transparent about. Shipping GPT-6.3 Astra, native audio and video understanding, Persistent mode in Codex, Skydive, GPT-Live-1.2 and GPT-Ada all within a couple of weeks was excessive. Whatever our reasons were.\n\nWe gave you 3X the usage on Astra. I then noticed that number was going down as you used it and intervened on several occasions.\n\nYou shouldn’t have to turn on notifications on X to understand whether you’re going to bed tonight. I don’t think that’s right and you deserve a better developer experience.\n\nMany of you have asked how this happened. Humans here decide when to reset your rate limits. In this particular case, that human was me.\n\nHaving reviewed the logs, I can confirm the rate limit worked exactly as intended until I disabled it.\n\nI know some of you trust me less now when I say that was the last reset of the year. I get it and an apology won’t fix that alone. In the interest of full transparency, at the time of announcing the last reset of the year, I had already scheduled another one. See you tomorrow.",
+      "createdAt": "2026-12-31T04:13:28.000Z",
+      "url": "https://x.com/thsottiaux/status/2138488687654748540",
+      "kind": "post",
+      "replyToId": null,
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "f25ace7ba5ff6fa8eda93bc47721f25cb93d8652e8cb466a32bc2f92923375e8",
+      "firstSeenAt": "2026-12-31T21:53:58.838Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
+      "editedAt": null
+    },
+    {
+      "id": "2138435659216089127",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@itssotsot OpenAI",
+      "createdAt": "2026-12-31T00:42:46.000Z",
+      "url": "https://x.com/thsottiaux/status/2138435659216089127",
+      "kind": "reply",
+      "replyToId": "2138282150935843151",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "b76af7ab27ddfd08cb98bc392ac8e6911cfe69c5c4e74dde542b8f398c7833ac",
+      "firstSeenAt": "2026-12-31T21:53:58.838Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
+      "editedAt": null
+    },
+    {
+      "id": "2138433617319936035",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@threejs Three.js 🤜 🤛 Codex\n\n(sound on, headphones even better) https://t.co/aVj84BVFya",
+      "createdAt": "2026-12-31T00:34:39.000Z",
+      "url": "https://x.com/thsottiaux/status/2138433617319936035",
+      "kind": "reply",
+      "replyToId": "2137929579394424970",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "5b7eeb26d6a5605948e8de7007fb6801e9bcf64b7a6800d672ccde6440f422a2",
+      "firstSeenAt": "2026-12-31T21:53:58.838Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
+      "editedAt": null
+    },
+    {
+      "id": "2138427656140116438",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@TimJayas Not today, not today",
+      "createdAt": "2026-12-31T00:10:57.000Z",
+      "url": "https://x.com/thsottiaux/status/2138427656140116438",
+      "kind": "reply",
+      "replyToId": "2138402112426164726",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "9a46f7a2d74f45bfae59322b033f634d0d6953f2c55932a64f69189dd81bd8dd",
+      "firstSeenAt": "2026-12-31T21:53:58.838Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
+      "editedAt": null
+    },
+    {
+      "id": "2138418160546218012",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "A couple things!\n\n- Luna is by itself very cheap (80 times less on a per token basis).\n- You are showing the messages part of the dashboard, not the usage part. I doubt that this is translating into much usage, it should be ~ 0.1% of total weekly usage.\n- The increase is due to Luna being used for progress labels, which are update summaries shown while the main thread is going and we made some changes to it recently where it is more frequent for long tasks.\n\nAnd I think that should all in all answer your concerns.",
+      "createdAt": "2026-12-30T23:33:14.000Z",
+      "url": "https://x.com/thsottiaux/status/2138418160546218012",
+      "kind": "reply",
+      "replyToId": "2138403442729300359",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "00dd722871f2fefd32d5b9929078cba298947d77a989a28e78a05e535ad28fdd",
+      "firstSeenAt": "2026-12-31T21:53:58.838Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
+      "editedAt": null
+    },
+    {
+      "id": "2138401327361507837",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@ishuagra02 Just chit chatting with Taelin to see how we can help. But let's get you 100k followers shall we",
+      "createdAt": "2026-12-30T22:26:20.000Z",
+      "url": "https://x.com/thsottiaux/status/2138401327361507837",
+      "kind": "reply",
+      "replyToId": "2138189821986365650",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "a45e4bf53bb25356d616dcf89838faa7ed9a8df47c6a255d060458343963cc5c",
+      "firstSeenAt": "2026-12-31T21:53:58.838Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
+      "editedAt": null
+    },
+    {
+      "id": "2138400778054504849",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@buildwithrajath Thank you codex",
+      "createdAt": "2026-12-30T22:24:09.000Z",
+      "url": "https://x.com/thsottiaux/status/2138400778054504849",
+      "kind": "reply",
+      "replyToId": "2138230279018045579",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "68a798e8e08fc7f493133c782d250dfcea7da54da8cb88e5b70818b906f6ba09",
+      "firstSeenAt": "2026-12-31T21:53:58.838Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
+      "editedAt": null
+    },
+    {
+      "id": "2138396989427707926",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@RichardAGetz We use Luna for generating the titles and other small tasks that are unrelated to your main agent and its functioning.",
+      "createdAt": "2026-12-30T22:09:06.000Z",
+      "url": "https://x.com/thsottiaux/status/2138396989427707926",
+      "kind": "reply",
+      "replyToId": "2138396715304779878",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "076244daf44a2a66095fbf8cc5220e963be9877247289c6c1b10ef7d69c13645",
+      "firstSeenAt": "2026-12-31T21:53:58.838Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
+      "editedAt": null
+    },
+    {
+      "id": "2138392508099121291",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@jxnlco Do you need to @ tag?",
+      "createdAt": "2026-12-30T21:51:17.000Z",
+      "url": "https://x.com/thsottiaux/status/2138392508099121291",
+      "kind": "reply",
+      "replyToId": "2138366091823038713",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "ad81763e0ba8096060a27780fe2d2f2f8e4108b709c4196902d8ae5cbfc500b7",
+      "firstSeenAt": "2026-12-31T21:53:58.838Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
+      "editedAt": null
+    },
+    {
+      "id": "2138391633905508386",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@rileybrown Team has been super hard at it. Improved a lot over the last month. Tell us if there is more you think we should push on, there are still two days in 2026.",
+      "createdAt": "2026-12-30T21:47:49.000Z",
+      "url": "https://x.com/thsottiaux/status/2138391633905508386",
+      "kind": "reply",
+      "replyToId": "2138320620110905753",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "7b288618cacf099f7cdfd16323c26bed8c04299a87dfb4bc94c7d7c9daceffec",
+      "firstSeenAt": "2026-12-31T21:53:58.838Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
+      "editedAt": null
+    },
+    {
+      "id": "2138391202001297668",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@Economist9527 @ChatGPT @OpenAI @OpenAIDevs Really stunning. Sad you can't ride the bikes.",
+      "createdAt": "2026-12-30T21:46:06.000Z",
+      "url": "https://x.com/thsottiaux/status/2138391202001297668",
+      "kind": "reply",
+      "replyToId": "2138268210810290681",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "75ceb03f96cd91a4ab56646e6ec605c4f0fd4a42d0a2170f7ec0f0d268a23490",
+      "firstSeenAt": "2026-12-31T21:53:58.838Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
+      "editedAt": null
+    },
+    {
+      "id": "2138187410047631381",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "Time of the day should not matter.\n\nIf you can share more details in DM on history on/off then can take a look with the team, it definitely influences behavior based on past feedback and trajectories, but what you’re describing sounds more drastic.\n\nIf you want to truly push it, ask to increase the configuration for max subagents to 16 or 32 and use ultra.",
+      "createdAt": "2026-12-30T08:16:18.000Z",
+      "url": "https://x.com/thsottiaux/status/2138187410047631381",
+      "kind": "reply",
+      "replyToId": "2138110514895196273",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "0be1b8da16ec8dc6f5d7b4673550476f57d50cfbebe9a98d2b4e2fc2380f3635",
+      "firstSeenAt": "2026-12-31T21:53:58.838Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
+      "editedAt": null
+    },
+    {
+      "id": "2138184585750180332",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@norbertbodziony Norbert, what’s going on, why does this have 5 data points, incomplete data and you’re running different tasks for different models. Confused.",
+      "createdAt": "2026-12-30T08:05:05.000Z",
+      "url": "https://x.com/thsottiaux/status/2138184585750180332",
+      "kind": "reply",
+      "replyToId": "2137874216309690806",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "3042c43c9d9965494f160a7273dedca59ea626ce67eecc337cc00b7593f73c23",
+      "firstSeenAt": "2026-12-31T21:53:58.838Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
+      "editedAt": null
+    },
+    {
+      "id": "2138183421675569180",
+      "authorId": "1953337039510003712",
+      "handle": "thsottiaux",
+      "text": "@VictorTaelin Hey Taelin. Let’s get you set up. See DM",
+      "createdAt": "2026-12-30T08:00:27.000Z",
+      "url": "https://x.com/thsottiaux/status/2138183421675569180",
+      "kind": "reply",
+      "replyToId": "2138069426578805175",
+      "quote": null,
+      "verified": true,
+      "source": "fxembed",
+      "fingerprint": "045499af83f48356454b3f226fa14cfc2ae0d17c622f921f45b53aa71454adfa",
+      "firstSeenAt": "2026-12-31T21:53:58.838Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
+      "editedAt": null
+    },
+    {
       "id": "2138087855608275015",
       "authorId": "1953337039510003712",
       "handle": "thsottiaux",
@@ -15,7 +372,7 @@
       "source": "fxembed",
       "fingerprint": "ec0555444f1a7ae803c5e20d31412c340dfbef36b2720dc1ffc155c17f0b5de1",
       "firstSeenAt": "2026-12-30T01:57:07.682Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -44,7 +401,7 @@
       "source": "fxembed",
       "fingerprint": "3ac9c968fdbac0f1a28e79b552c848f2a0855726e731ada718aec1b37aefde4c",
       "firstSeenAt": "2026-12-30T01:57:07.682Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -61,7 +418,7 @@
       "source": "fxembed",
       "fingerprint": "048bac207de01a2b8f6ab5362b170882899f3e0a9a0349e40b0e25f10517d2d0",
       "firstSeenAt": "2026-12-30T01:57:07.682Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -78,7 +435,7 @@
       "source": "fxembed",
       "fingerprint": "a9a0cee7152134dc3ac2c65e5d239d220131a738564b5bbb51f3fe906c26b7b6",
       "firstSeenAt": "2026-12-30T01:57:07.682Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -95,7 +452,7 @@
       "source": "fxembed",
       "fingerprint": "9cf550a11b87f5469da74e5f8010069462fbbdafe6d6f925f0b0d65a474fdc40",
       "firstSeenAt": "2026-12-29T21:16:07.579Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -112,7 +469,7 @@
       "source": "fxembed",
       "fingerprint": "80dfd274458b5b3e64f2a678b58271a78d06a867b9913ca5ba3fd20eef142d84",
       "firstSeenAt": "2026-12-29T04:40:45.288Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -129,7 +486,7 @@
       "source": "fxembed",
       "fingerprint": "3dd9018764f885e81b85fdf6a6df3d2e8c9c187d6b01fe9e99bd7c0ed40ac35e",
       "firstSeenAt": "2026-12-29T04:40:45.288Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -146,7 +503,7 @@
       "source": "fxembed",
       "fingerprint": "1d0323d1f54bbdb9cb2fb7352bd22876f73c9255dca6081f940c33f122b60fdb",
       "firstSeenAt": "2026-12-29T04:40:45.288Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -163,7 +520,7 @@
       "source": "fxembed",
       "fingerprint": "b2aad96ca545979096085fb67bc3a6a925df72d45d7465cb71e643b8a7e72efb",
       "firstSeenAt": "2026-12-29T04:40:45.288Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -180,7 +537,7 @@
       "source": "fxembed",
       "fingerprint": "373abdac5592c156643a4d0fe8a847a54e9d866e7289f6bbbbd02e1230a41414",
       "firstSeenAt": "2026-12-28T02:53:27.730Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -197,7 +554,7 @@
       "source": "fxembed",
       "fingerprint": "ce455887cd78e24a232fc5d41ec5c8fe53a398b95e4e878656381241205e88dd",
       "firstSeenAt": "2026-12-27T10:26:25.107Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -214,7 +571,7 @@
       "source": "fxembed",
       "fingerprint": "f21c85bbf3a6711a71b3a27677c36cc9f0432adec7efcb7d680260b89ffe8e3b",
       "firstSeenAt": "2026-12-27T10:26:25.107Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -231,7 +588,7 @@
       "source": "fxembed",
       "fingerprint": "df8ab7c6ceccc08000e48a7472bea8ae8bdafa186dd24b5c55dc73eb4faff19e",
       "firstSeenAt": "2026-12-27T10:26:25.107Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -260,7 +617,7 @@
       "source": "fxembed",
       "fingerprint": "217c281ec01b07ba557e5bc325152c829a7d2559385a75a309949b8b5e5688ee",
       "firstSeenAt": "2026-12-27T10:26:25.107Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -277,7 +634,7 @@
       "source": "fxembed",
       "fingerprint": "c12624db8de78b40610f8261b54aa3a96a9fdbfca5036fc7c3c8d5edd7308076",
       "firstSeenAt": "2026-12-27T10:26:25.107Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -294,7 +651,7 @@
       "source": "fxembed",
       "fingerprint": "1f7e010523f4812bafe50ac215cbd23d0d21346f5bc9210434d62ea476fcf25c",
       "firstSeenAt": "2026-12-27T10:26:25.107Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -311,7 +668,7 @@
       "source": "fxembed",
       "fingerprint": "5b9c3179a8a0017fe0d4fe1e1495179a7a24d2f1a45d922e447a2550f0a47979",
       "firstSeenAt": "2026-12-27T10:26:25.107Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -328,7 +685,7 @@
       "source": "fxembed",
       "fingerprint": "d002fed52b1251068d20cdf5d4397588a5ad9a2e891c850dfcb66a10278834ee",
       "firstSeenAt": "2026-12-27T10:26:25.107Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -345,7 +702,7 @@
       "source": "fxembed",
       "fingerprint": "cc4d77452bb18c6c1a17ec3ff9dbbbe68f5ac35fbb30790529466469c4c244c8",
       "firstSeenAt": "2026-12-26T22:50:03.573Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -362,7 +719,7 @@
       "source": "fxembed",
       "fingerprint": "7e6c87442f0d0bd374c678eb8447d111719d6e0ff10c49779902da9a72f75d99",
       "firstSeenAt": "2026-12-26T22:50:03.573Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -379,7 +736,7 @@
       "source": "fxembed",
       "fingerprint": "ed6eb0d4e0ffcf825ebdd1dc80fc5f7668d92ac0f2761612963a62869b40138b",
       "firstSeenAt": "2026-12-26T22:50:03.573Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -396,7 +753,7 @@
       "source": "fxembed",
       "fingerprint": "b911c295073db680b7b1d133be8db491a15541d835f4f5a0c0f60896e1c69e6e",
       "firstSeenAt": "2026-12-26T18:55:30.824Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -413,7 +770,7 @@
       "source": "fxembed",
       "fingerprint": "b2293c9c3d8282bd520c93904c391e10e92ac3e9cdda6a3e42d928eee304b061",
       "firstSeenAt": "2026-12-26T18:55:30.824Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -447,7 +804,7 @@
       "source": "fxembed",
       "fingerprint": "132006720bc1849aeea4330b7b0611390a52d312d8e88a2c1e80a77538f361a2",
       "firstSeenAt": "2026-12-26T06:05:00.162Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -464,7 +821,7 @@
       "source": "fxembed",
       "fingerprint": "04869c32d910ba8a399c5f829f80e2ac7407e850e333c4890822854b7f7e3232",
       "firstSeenAt": "2026-12-26T06:05:00.162Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -481,7 +838,7 @@
       "source": "fxembed",
       "fingerprint": "50c77b0f26a2d09103010171b282157f44cb7b1166ca16c5e0003c37bf796376",
       "firstSeenAt": "2026-12-26T00:10:20.148Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -510,7 +867,7 @@
       "source": "fxembed",
       "fingerprint": "c75e3dd30aba192ca5e1ce47f3e426fe13911300662bd41a03ddc73accf5ecc6",
       "firstSeenAt": "2026-12-26T00:10:20.148Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": "2026-12-30T01:57:07.682Z"
     },
     {
@@ -527,7 +884,7 @@
       "source": "fxembed",
       "fingerprint": "d9b315e66b83f88fad4349b345caf90aea9eb0ce0b36bd87653231416a97102c",
       "firstSeenAt": "2026-12-26T00:10:20.148Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -544,7 +901,7 @@
       "source": "fxembed",
       "fingerprint": "6adf3786b325248ed65c231f96947001fd983ffc2b2745d51e2ea2acba47427f",
       "firstSeenAt": "2026-12-26T00:10:20.148Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -561,7 +918,7 @@
       "source": "fxembed",
       "fingerprint": "d36d4babd1184ee4b899263a156948b491f8f27a617825b6380cc773b8952326",
       "firstSeenAt": "2026-12-26T00:10:20.148Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -578,7 +935,7 @@
       "source": "fxembed",
       "fingerprint": "eb9418a3035dca9518653d0a2d30dc50a908eb6b6e4237a8fca4e1ba8f6811ce",
       "firstSeenAt": "2026-12-26T00:10:20.148Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -595,7 +952,7 @@
       "source": "fxembed",
       "fingerprint": "7d52bac38d051461d143d618a3191531fcc18da43dbac0b1218cda4c22a8f862",
       "firstSeenAt": "2026-12-24T23:31:32.618Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -624,7 +981,7 @@
       "source": "fxembed",
       "fingerprint": "07013fb4fa85dd5a6e01f9b9ffba166666368a3b4e0820d9a8d6aa82d69c1b94",
       "firstSeenAt": "2026-12-24T11:37:24.325Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -641,7 +998,7 @@
       "source": "fxembed",
       "fingerprint": "33c0deb4b2ba4adc6639f773dfdd1f374836fa228fd354d3ac03f792ce5f3599",
       "firstSeenAt": "2026-12-24T11:37:24.325Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -658,7 +1015,7 @@
       "source": "fxembed",
       "fingerprint": "c122f7e559a1ae51825a86df13c20501b6cb0fcae155afe574da231b80d31540",
       "firstSeenAt": "2026-12-24T11:37:24.325Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -675,7 +1032,7 @@
       "source": "fxembed",
       "fingerprint": "48a48a4eaf5aaed46d1ee62824b1dd609c272f73272fe71dc2f2d513e4160273",
       "firstSeenAt": "2026-12-24T11:37:24.325Z",
-      "lastSeenAt": "2026-12-30T01:57:07.682Z",
+      "lastSeenAt": "2026-12-31T21:53:58.838Z",
       "editedAt": null
     },
     {
@@ -11067,14 +11424,14 @@
       "editedAt": null
     }
   ],
-  "cursor": "2138087855608275015",
-  "lastAttemptAt": "2026-12-31T15:22:29.212Z",
-  "lastSuccessAt": "2026-12-30T01:57:07.682Z",
-  "status": "error",
-  "error": "免费来源返回 HTTP 500",
+  "cursor": "2138708920264990785",
+  "lastAttemptAt": "2026-12-31T21:53:58.838Z",
+  "lastSuccessAt": "2026-12-31T21:53:58.838Z",
+  "status": "ok",
+  "error": null,
   "collection": {
-    "pages": 2,
-    "requests": 3,
-    "fetched": 38
+    "pages": 3,
+    "requests": 4,
+    "fetched": 57
   }
 }
