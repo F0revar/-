@@ -11425,10 +11425,10 @@
     }
   ],
   "cursor": "2138708920264990785",
-  "lastAttemptAt": "2026-12-31T21:53:58.838Z",
+  "lastAttemptAt": "2027-01-01T02:47:55.656Z",
   "lastSuccessAt": "2026-12-31T21:53:58.838Z",
-  "status": "ok",
-  "error": null,
+  "status": "error",
+  "error": "免费来源返回 HTTP 500",
   "collection": {
     "pages": 3,
     "requests": 4,
